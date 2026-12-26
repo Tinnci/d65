@@ -19,7 +19,7 @@ in ISO/CIE 11664-2:2022, Table B.1. See each metadata file for the complete supp
 ## Dataset license
 
 These eight CIE files are **CC BY-SA 4.0**, as specified in their `rightsList` metadata, independently
-of this repository's MIT source-code license. Retain CIE attribution and this notice when
+of this repository's MITNC-1.1 source-code license. Retain CIE attribution and this notice when
 redistributing them. License: [Creative Commons Attribution-ShareAlike 4.0 International](https://creativecommons.org/licenses/by-sa/4.0/).
 No source dataset values were changed. The project's Swift implementation and validation script
 are separate original code; computed target values are attributed to these CIE datasets.

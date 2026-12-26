@@ -8,7 +8,7 @@
   <img src="https://img.shields.io/badge/macOS-14%2B-555555" alt="macOS 14+">
   <img src="https://img.shields.io/badge/iOS-17%2B-555555" alt="iOS 17+">
   <img src="https://img.shields.io/badge/Swift-6-555555" alt="Swift 6">
-  <a href="LICENSE"><img src="https://img.shields.io/badge/licence-MIT-555555" alt="MIT licence"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/licence-MITNC--1.1-555555" alt="MITNC-1.1 licence"></a>
 </p>
 
 D65 measures a display's white with the iPhone's ambient-light sensor, solves three per-channel
@@ -310,6 +310,6 @@ applied as per-channel gains through the render server. The full write-up — co
 
 ## Licence
 
-Source code: MIT. See [LICENSE](LICENSE). Bundled CIE datasets are CC BY-SA 4.0;
+Source code: MIT + No Capture License (MITNC-1.1). See [LICENSE](LICENSE). Bundled CIE datasets are CC BY-SA 4.0;
 see their [attribution and license notice](Sources/D65Core/Resources/CIE/README.md). The DDC/CI transport is ported from MonitorControl (MIT); see
 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
